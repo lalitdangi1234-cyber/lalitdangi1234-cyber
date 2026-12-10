@@ -1,13 +1,21 @@
-# lalitdangi1234-cybe
-My Professional AI/ML Developer Profile
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:005C97,100:00D4FF&height=220&section=header&text=Lalit%20Dangi&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descAlignY=60"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:005C97,100:00D4FF&height=230&section=header&text=Lalit%20Dangi&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning&descAlignY=58"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Aspiring+AI%2FML+Developer;Python+Developer;Data+Science+Enthusiast;Deep+Learning+Learner;Turning+Data+Into+Intelligence" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Aspiring+AI%2FML+Engineer;Python+Developer;Data+Science+Enthusiast;Deep+Learning+Learner;Building+Intelligent+Solutions"/>
 
-<img src="https://komarev.com/ghpvc/?username=lalitdangi1234-cybe&label=Profile%20Views&color=00b4d8&style=for-the-badge"/>
+<br/>
+
+<a href="https://lalit-portfolio-eight.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://github.com/lalitdangi1234-cyber">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=lalitdangi1234-cyber&color=00b4d8&style=for-the-badge&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -15,44 +23,55 @@ My Professional AI/ML Developer Profile
 
 ## 👨‍💻 About Me
 
-- 🤖 Passionate about Artificial Intelligence and Machine Learning.
-- 🐍 Learning and building applications using Python.
-- 📊 Interested in Data Science and Data Analytics.
-- 🧠 Exploring Deep Learning, CNN, NLP and Transformers.
+I am an aspiring AI/ML Engineer passionate about building intelligent, data-driven solutions using Python, Machine Learning and Deep Learning.
+
+- 📍 Based in Indore, Madhya Pradesh, India.
 - 🎓 Completed 3 months of AI/ML fundamentals training at Grow Tech.
-- 🚀 Building real-world Machine Learning projects.
-- 📈 Learning something new every day.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 📊 Exploring Data Science and Data Analytics.
+- 🧠 Currently learning Deep Learning, NLP and Transformers.
+- 🚀 Building real-world AI and ML applications.
+- 💼 Open to internships and entry-level opportunities.
 - 🎯 Goal: Become a skilled AI/ML Engineer.
 
 ---
 
-## 🛠️ Languages and Technologies
-
-<div align="center">
+## 🛠️ Technical Skills
 
 ### Programming Languages
 
+<p align="left">
 <img src="https://skillicons.dev/icons?i=python"/>
+</p>
 
-### Artificial Intelligence & Machine Learning
+### Machine Learning & Deep Learning
 
+<p align="left">
 <img src="https://skillicons.dev/icons?i=tensorflow,sklearn"/>
+</p>
 
-### Data Science & Analytics
+### Data Science & Visualization
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+### Web Development & Deployment
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,flask,fastapi,vercel"/>
+</p>
 
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,flask"/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+</p>
 
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-
-</div>
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
 ---
 
@@ -60,42 +79,79 @@ My Professional AI/ML Developer Profile
 
 ### 🌍 Air Quality Index
 
-A Machine Learning project focused on air quality analysis and AQI prediction.
+A Machine Learning application focused on air quality analysis and AQI prediction.
 
-**Technologies:** Python, Machine Learning, Pandas, NumPy
+**Domain:** Machine Learning | Regression | Environmental Analytics
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-00B894?style=for-the-badge&logo=render&logoColor=white)](https://air-quality-index-lsaz.onrender.com/)
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Flask
 
-### 🥔 Potato Disease Classification
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/lalitdangi1234-cyber/Air-Quality-Index)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=render&logoColor=white)](https://air-quality-index-lsaz.onrender.com/)
 
-A Deep Learning project exploring potato leaf disease classification using Convolutional Neural Networks.
+---
 
-**Technologies:** Python, CNN, TensorFlow
+### 🌱 CNN Plant Disease Classification
+
+A Deep Learning project exploring plant leaf disease identification using Convolutional Neural Networks.
+
+**Domain:** Deep Learning | Computer Vision | Image Classification
+
+**Technologies:** Python, TensorFlow, CNN
+
+**Status:** Under Development
+
+[![Source Code](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github)](https://github.com/lalitdangi1234-cyber/CNN-Plant-Disease-Classification)
+
+---
+
+### 🛵 Food Delivery Time Prediction
+
+A Machine Learning project designed to estimate food delivery time using regression techniques.
+
+**Domain:** Machine Learning | Regression | Predictive Analytics
+
+**Technologies:** Python, Scikit-learn, FastAPI, React
+
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/lalitdangi1234-cyber/Food-Delivery-Time-Prediction)
+
+---
+
+### 💻 Personal Developer Portfolio
+
+A personal portfolio showcasing my technical skills, projects and learning journey.
+
+**Technologies:** React, JavaScript, Vite, Vercel
+
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/lalitdangi1234-cyber/lalit-portfolio)
+[![Live Website](https://img.shields.io/badge/Live_Website-0078D4?style=for-the-badge&logo=vercel&logoColor=white)](https://lalit-portfolio-eight.vercel.app/)
 
 ---
 
 ## 📚 Currently Learning
 
-- Advanced Python
-- Machine Learning Algorithms
-- Deep Learning
+- Advanced Python Programming
+- Supervised and Unsupervised Learning
+- Model Evaluation and Hyperparameter Tuning
+- Artificial Neural Networks
 - Convolutional Neural Networks
-- Recurrent Neural Networks and LSTM
+- RNN and LSTM
 - Natural Language Processing
 - Attention Mechanism and Transformers
-- Model Deployment
+- Model Deployment and MLOps Fundamentals
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lalitdangi1234-cybe&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lalitdangi1234-cyber&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lalitdangi1234-cybe&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lalitdangi1234-cyber&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=lalitdangi1234-cybe&theme=tokyonight&hide_border=true"/>
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=lalitdangi1234-cyber&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -105,7 +161,7 @@ A Deep Learning project exploring potato leaf disease classification using Convo
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lalitdangi1234-cybe&theme=tokyo-night&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lalitdangi1234-cyber&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
@@ -115,7 +171,11 @@ A Deep Learning project exploring potato leaf disease classification using Convo
 
 <div align="center">
 
-<a href="https://github.com/lalitdangi1234-cybe">
+<a href="https://lalit-portfolio-eight.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://github.com/lalitdangi1234-cyber">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -125,10 +185,12 @@ A Deep Learning project exploring potato leaf disease classification using Convo
 
 <div align="center">
 
-### 💡 Learn. Build. Innovate. Repeat.
+### 💡 Transforming Data Into Intelligent Solutions
 
-⭐ Thank you for visiting my GitHub profile!
+**Learn • Build • Innovate • Repeat**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:005C97,100:00D4FF&height=120&section=footer"/>
+⭐ Thank you for visiting my profile!
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:005C97,100:00D4FF&height=130&section=footer"/>
 
 </div>
